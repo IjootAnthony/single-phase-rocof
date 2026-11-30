@@ -1,0 +1,19 @@
+B = 12, noise 0.001 p.u.; margin = worst error / limit (P class)
+zc     G=0 F=6    margin 1.479
+zc     G=0 F=8    margin 1.327
+zc     G=0 F=10   margin 1.321
+zc     G=2 F=6    margin 1.045
+zc     G=2 F=8    margin 0.807
+zc     G=2 F=10   margin 0.813
+zc     G=4 F=6    margin 0.868
+zc     G=4 F=8    margin 0.824
+zc     G=4 F=10   margin 0.764
+phasor L=8 T=16 IT=12  margin 1.046
+phasor L=10 T=16 IT=14  margin 0.693
+phasor L=10 T=20 IT=16  margin 0.654
+phasor L=12 T=20 IT=16  margin 0.654
+phasor L=12 T=24 IT=20  margin 0.651
+fll    A=15 C=24 R=16  margin 0.625
+fll    A=16 C=24 R=16  margin 0.572
+fll    A=16 C=28 R=20  margin 0.572
+fll    A=17 C=26 R=18  margin 0.575

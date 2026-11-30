@@ -1,0 +1,4 @@
+noise 0.0005 pu
+P B=12 phasorhsteady 3.48/0.229  harmonic 2.29/0.229  mod_amp 3.05/0.229  mod_phase 3.65/0.469  ramp 2.78/0.259  | resp 50/66 ms  lat 27.7/37.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS
+noise 0.0003 pu
+P B=12 phasorhsteady 3.39/0.229  harmonic 2.29/0.191  mod_amp 2.29/0.229  mod_phase 2.94/0.425  ramp 2.51/0.183  | resp 50/68 ms  lat 27.7/37.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS

@@ -1,0 +1,5 @@
+Processing delay after the completing sample (ROCOF fit 3 cycles), 6.4 kHz samples
+  zc      frequency  52.00 samples =  8.12 ms   ROCOF  52.00 samples =  8.12 ms
+  phasor  frequency  15.00 samples =  2.34 ms   ROCOF  15.00 samples =  2.34 ms
+  phasorh frequency  17.00 samples =  2.66 ms   ROCOF  17.00 samples =  2.66 ms
+  fll     frequency  13.62 samples =  2.13 ms   ROCOF  13.62 samples =  2.13 ms

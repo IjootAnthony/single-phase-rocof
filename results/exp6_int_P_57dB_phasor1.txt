@@ -1,0 +1,1 @@
+P B=12 phasor1steady 6.91/0.458  harmonic 5.72/0.496  mod_amp 5.72/0.572  mod_phase 6.07/0.635  ramp 5.88/0.431  | resp 362/1428 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy fail (excl. oob)  timing fail

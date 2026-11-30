@@ -1,0 +1,6 @@
+SkyWater 130 nm HD, tt, 25 C, 1.8 V; clock = 6.4 kHz (zc, phasor), 51.2 kHz (fll, shared multiplier); pre-layout.
+Activity: 50.2 Hz, 1 p.u., 0.1% noise, gate-level simulation of 0.35 s, power from 0.25 s on; outputs checked vs RTL. ROCOF fit 3 cycles.
+
+variant       area um2  cells   FFs  leak nW  total nW  seq nW  gl==rtl
+phasor_B12_W3     58471   7793   512    22.95    323.86  154.10  yes (15 f, 13 r)
+phasor_B10_W3     55100   7297   492    21.54    296.29  147.67  yes (15 f, 13 r)

@@ -1,0 +1,4 @@
+tri1 D=1   B=12 SNR=57 dB  worst 1.19 (steady)
+tri1 D=1   B=10 SNR=63 dB  worst 1.08 (steady)
+tri1 D=1   B=10 SNR=inf dB  worst 0.85 (steady)
+tri1 D=1   B=11 SNR=63 dB  worst 0.76 (steady)

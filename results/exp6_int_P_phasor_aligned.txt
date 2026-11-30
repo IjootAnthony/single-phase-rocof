@@ -1,0 +1,2 @@
+P B=10 phasor steady 3.48/0.172  harmonic 2.29/0.114  mod_amp 2.29/0.095  mod_phase 5.33/0.689  ramp 3.22/0.123  | resp 74/112 ms  lat 39.4/59.1 ms  | accuracy PASS (excl. oob)  timing fail
+P B=12 phasor steady 3.48/0.153  harmonic 2.29/0.114  mod_amp 2.29/0.095  mod_phase 5.88/0.689  ramp 2.94/0.106  | resp 74/112 ms  lat 36.4/58.0 ms  | accuracy PASS (excl. oob)  timing fail

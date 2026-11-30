@@ -1,0 +1,8 @@
+signals 90 (30 records x live phases), quiet reports 9927, disturbances ending inside the record 9
+design   max|FE|   p99|FE|  max|RFE|  p99|RFE|  recovery max  median
+ZC        10.26m     2.79m    0.671    0.192         500ms   120ms  never 0
+PH         8.26m     2.58m    0.645    0.163         500ms   120ms  never 0
+FLL        4.87m     2.08m    0.594    0.144         500ms   120ms  never 0
+PH/2      15.52m     3.62m    1.583    0.313         500ms   120ms  never 0
+PH1       18.57m     3.93m    1.641    0.380         500ms   140ms  never 0
+units: FE in mHz, RFE in Hz/s; limits 5 mHz, 0.4 Hz/s (P class steady state)

@@ -1,0 +1,4 @@
+tri2 D=0.5 B=12 SNR=57 dB  worst 1.05 (harmonic)
+tri2 D=0.5 B=10 SNR=63 dB  worst 0.80 (steady)
+tri2 D=0.5 B=10 SNR=inf dB  worst 0.68 (ramp)
+tri2 D=0.5 B=11 SNR=63 dB  worst 0.62 (harmonic)

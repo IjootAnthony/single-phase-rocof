@@ -1,0 +1,4 @@
+dc=0.0%  phasor1_dcb8 worst 0.92 (steady)  FE 4.62 mHz  RFE 0.286 Hz/s
+dc=0.0%  phasor1_dcb10 worst 0.92 (steady)  FE 4.62 mHz  RFE 0.248 Hz/s
+dc=1.0%  phasor1_dcb8 worst 0.85 (steady)  FE 4.24 mHz  RFE 0.267 Hz/s
+dc=1.0%  phasor1_dcb10 worst 0.92 (steady)  FE 4.62 mHz  RFE 0.305 Hz/s

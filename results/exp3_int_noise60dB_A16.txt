@@ -1,0 +1,15 @@
+B=8  zc     stea   12.47/ 0.041  harm    8.46/ 0.034  modu    9.85/ 0.423  ramp   11.10/ 0.264  fail
+B=8  phasor stea    6.75/ 0.033  harm    6.16/ 0.026  modu    6.83/ 0.422  ramp    6.49/ 0.247  fail
+B=8  fll    stea    4.76/ 0.024  harm    4.17/ 0.021  modu   10.46/ 0.344  ramp    4.88/ 0.238  PASS
+B=10 zc     stea    4.47/ 0.017  harm    3.71/ 0.021  modu    6.73/ 0.413  ramp    3.55/ 0.261  PASS
+B=10 phasor stea    2.90/ 0.023  harm    2.50/ 0.010  modu    4.98/ 0.426  ramp    2.42/ 0.239  PASS
+B=10 fll    stea    2.13/ 0.014  harm    2.23/ 0.011  modu    8.11/ 0.351  ramp    2.63/ 0.234  PASS
+B=12 zc     stea    3.17/ 0.014  harm    3.55/ 0.016  modu    5.38/ 0.410  ramp    3.27/ 0.264  PASS
+B=12 phasor stea    2.70/ 0.022  harm    2.02/ 0.009  modu    4.36/ 0.424  ramp    2.27/ 0.246  PASS
+B=12 fll    stea    1.74/ 0.010  harm    2.09/ 0.013  modu    7.90/ 0.349  ramp    2.44/ 0.232  PASS
+B=14 zc     stea    3.12/ 0.014  harm    3.91/ 0.016  modu    5.41/ 0.409  ramp    2.98/ 0.261  PASS
+B=14 phasor stea    2.77/ 0.022  harm    2.09/ 0.008  modu    5.21/ 0.425  ramp    2.48/ 0.241  PASS
+B=14 fll    stea    1.75/ 0.013  harm    1.91/ 0.013  modu    8.48/ 0.346  ramp    1.99/ 0.235  PASS
+B=16 zc     stea    3.00/ 0.017  harm    3.42/ 0.015  modu    6.32/ 0.410  ramp    3.69/ 0.258  PASS
+B=16 phasor stea    3.39/ 0.027  harm    2.15/ 0.009  modu    4.27/ 0.423  ramp    2.51/ 0.242  PASS
+B=16 fll    stea    1.76/ 0.013  harm    1.83/ 0.013  modu    7.83/ 0.347  ramp    2.03/ 0.232  PASS

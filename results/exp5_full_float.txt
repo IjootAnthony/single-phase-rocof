@@ -1,0 +1,36 @@
+Class P: max FE (mHz) / max RFE (Hz/s), verdict against limits
+estimator                steady              harmonic               mod_amp             mod_phase                  ramp
+zc          0.02   ok  0.000  ok   0.00   ok  0.000  ok   0.21   ok  0.002  ok   3.31   ok  0.403  ok   0.04   ok  0.230  ok
+zc-short    0.02   ok  0.001  ok   0.00   ok  0.000  ok   0.21   ok  0.003  ok   3.31   ok  0.067  ok   0.04   ok  0.023  ok
+zc-2        0.02   ok  0.001  ok   0.00   ok  0.000  ok   0.21   ok  0.003  ok   3.31   ok  0.048  ok   0.04   ok  0.007  ok
+phasor      1.60   ok  0.038  ok   0.00   ok  0.000  ok   0.00   ok  0.000  ok   3.21   ok  0.066  ok   1.38   ok  0.046  ok
+ipdft       0.39   ok  0.009  ok   0.00   ok  0.000  ok  13.11   ok  0.626  ok   1.23   ok  0.041  ok   0.51   ok  0.008  ok
+fll         0.00   ok  0.000  ok   3.47   ok  0.000  ok   7.68   ok  0.087  ok  11.00   ok  0.485  ok   2.10   ok  0.241  ok
+fll-short   0.00   ok  0.000  ok   3.47   ok  0.000  ok   7.68   ok  0.104  ok  11.00   ok  0.181  ok   2.10   ok  0.099  ok
+Timing, class P: step response (limit f 90 ms, ROCOF 120 ms), latency (limit 40 ms)
+  zc         resp f   66.0 ok   ROCOF  240.0 FAIL | latency f   24.4 ok   ROCOF  123.6 FAIL
+  zc-short   resp f   66.0 ok   ROCOF  104.0 ok   | latency f   24.4 ok   ROCOF   44.2 FAIL
+  zc-2       resp f   66.0 ok   ROCOF   84.0 ok   | latency f   24.4 ok   ROCOF   44.2 FAIL
+  phasor     resp f   74.0 ok   ROCOF  112.0 ok   | latency f   39.8 ok   ROCOF   59.8 FAIL
+  ipdft      resp f   54.0 ok   ROCOF   90.0 ok   | latency f   30.0 ok   ROCOF   50.0 FAIL
+  fll        resp f  160.0 FAIL ROCOF  252.0 FAIL | latency f   50.3 FAIL ROCOF  159.7 FAIL
+  fll-short  resp f  160.0 FAIL ROCOF  172.0 FAIL | latency f   50.3 FAIL ROCOF   79.7 FAIL
+
+Class M: max FE (mHz) / max RFE (Hz/s), verdict against limits
+estimator                steady              harmonic                   oob               mod_amp             mod_phase                  ramp
+zc          0.01   ok  0.000  ok   0.00   ok  0.000   - 747.89 FAIL  4.829   -   1.20   ok  0.011  ok  48.74   ok 11.289  ok   0.08   ok  0.000  ok
+zc-short    0.01   ok  0.001  ok   0.00   ok  0.000   - 747.89 FAIL 37.054   -   1.20   ok  0.034  ok  48.74   ok  2.488  ok   0.08   ok  0.001  ok
+zc-2        0.01   ok  0.002  ok   0.00   ok  0.000   - 747.89 FAIL 51.432   -   1.20   ok  0.036  ok  48.74   ok  1.798  ok   0.08   ok  0.002  ok
+phasor     20.99 FAIL  0.957FAIL   0.00   ok  0.000   - 178.85 FAIL  6.693   -   0.12   ok  0.003  ok  46.24   ok  2.440  ok  19.34 FAIL  0.873FAIL
+ipdft       0.68   ok  0.016  ok   0.00   ok  0.000   -1584.32 FAIL 30.425   -  80.01   ok  2.680  ok  18.04   ok  1.514  ok   0.83   ok  0.018  ok
+fll         0.00   ok  0.000  ok  34.92 FAIL  0.000   - 281.89 FAIL  0.526   -  21.62   ok  0.214  ok 136.95   ok 12.088  ok   0.06   ok  0.003  ok
+fll-short   0.00   ok  0.000  ok  34.92 FAIL  0.000   - 281.89 FAIL  1.963   -  21.62   ok  0.597  ok 136.95   ok  5.328  ok   0.06   ok  0.001  ok
+Timing, class M: step response (limit f 280 ms, ROCOF 280 ms), latency (limit 140 ms)
+  zc         resp f   66.0 ok   ROCOF  242.0 ok   | latency f   24.4 ok   ROCOF  123.6 ok
+  zc-short   resp f   66.0 ok   ROCOF  106.0 ok   | latency f   24.4 ok   ROCOF   44.2 ok
+  zc-2       resp f   66.0 ok   ROCOF   86.0 ok   | latency f   24.4 ok   ROCOF   44.2 ok
+  phasor     resp f   74.0 ok   ROCOF  114.0 ok   | latency f   39.8 ok   ROCOF   59.8 ok
+  ipdft      resp f   54.0 ok   ROCOF   94.0 ok   | latency f   30.0 ok   ROCOF   50.0 ok
+  fll        resp f  160.0 ok   ROCOF  298.0 FAIL | latency f   50.3 ok   ROCOF  159.7 FAIL
+  fll-short  resp f  160.0 ok   ROCOF  210.0 ok   | latency f   50.3 ok   ROCOF   79.7 ok
+

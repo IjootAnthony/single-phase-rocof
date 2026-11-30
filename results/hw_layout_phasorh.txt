@@ -1,0 +1,4 @@
+SkyWater 130 nm HD, tt, 25 C, 1.8 V; 6.4 kHz; OpenROAD place and route, OpenRCX parasitics,
+propagated clock tree; activity from gate-level simulation of the routed netlist (0.3 s, power from 0.2 s).
+
+variant          cells um2  die um2 clkbuf holdbuf viol  leak nW  total nW clock nW  gl==rtl

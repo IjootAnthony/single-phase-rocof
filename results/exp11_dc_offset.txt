@@ -1,0 +1,10 @@
+dc=0.5%  zc       worst 0.57 (harmonic)  FE 2.83 mHz  RFE 0.172 Hz/s
+dc=0.5%  phasor   worst 0.54 (steady)  FE 2.72 mHz  RFE 0.095 Hz/s
+dc=0.5%  phasorh  worst 0.83 (steady)  FE 4.15 mHz  RFE 0.267 Hz/s
+dc=0.5%  phasor1  worst 0.75 (steady)  FE 3.75 mHz  RFE 0.267 Hz/s
+dc=0.5%  fll      worst 0.91 (steady)  FE 4.55 mHz  RFE 0.068 Hz/s
+dc=1.0%  zc       worst 0.58 (steady)  FE 2.91 mHz  RFE 0.176 Hz/s
+dc=1.0%  phasor   worst 0.54 (steady)  FE 2.72 mHz  RFE 0.095 Hz/s
+dc=1.0%  phasorh  worst 0.85 (steady)  FE 4.24 mHz  RFE 0.267 Hz/s
+dc=1.0%  phasor1  worst 0.85 (steady)  FE 4.24 mHz  RFE 0.267 Hz/s
+dc=1.0%  fll      worst 2.09 (steady)  FE 10.47 mHz  RFE 0.106 Hz/s

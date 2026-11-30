@@ -1,0 +1,1 @@
+P B=11 phasorhsteady 3.48/0.267  harmonic 2.29/0.267  mod_amp 3.05/0.267  mod_phase 3.69/0.445  ramp 3.60/0.237  | resp 50/68 ms  lat 27.7/37.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS

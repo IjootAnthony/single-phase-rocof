@@ -1,0 +1,23 @@
+Latency (ms), frequency / ROCOF; limits P 40, M 140
+  zc           24.4   123.6
+  zc-short     24.4    44.2
+  phasor       39.8    59.8
+  ipdft        30.0    50.0
+  fll          50.3   159.7
+  fll-short    50.3    79.7
+
+Step response time (ms), class P limits: frequency 90, ROCOF 120
+  zc           66.0     inf
+  zc-short     66.0     inf
+  phasor       74.0     inf
+  ipdft        54.0    90.0
+  fll         160.0     inf
+  fll-short   160.0     inf
+
+Step response time (ms), class M limits: frequency 280, ROCOF 280
+  zc           66.0     inf
+  zc-short     66.0     inf
+  phasor       74.0     inf
+  ipdft        54.0    94.0
+  fll         160.0     inf
+  fll-short   160.0     inf

@@ -1,0 +1,6 @@
+tri1 Df=0.5cyc Dr=1.0cyc  worst 28.43 (harmonic)  resp 1740/604 ms  lat 17.5/27.5 ms  fail
+tri1 Df=0.5cyc Dr=2.0cyc  worst 28.43 (harmonic)  resp 1740/70 ms  lat 17.5/37.5 ms  fail
+tri1 Df=1.0cyc Dr=1.0cyc  worst 0.87 (steady)  resp 36/56 ms  lat 22.5/32.5 ms  PASS
+tri1 Df=1.0cyc Dr=2.0cyc  worst 0.87 (steady)  resp 36/76 ms  lat 22.5/42.5 ms  fail
+tri1 Df=2.0cyc Dr=1.0cyc  worst 0.58 (steady)  resp 56/76 ms  lat 32.5/42.5 ms  fail
+tri1 Df=2.0cyc Dr=2.0cyc  worst 0.58 (steady)  resp 56/94 ms  lat 32.5/52.5 ms  fail

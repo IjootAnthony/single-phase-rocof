@@ -1,0 +1,6 @@
+SkyWater 130 nm HD, tt, 25 C, 1.8 V; clock = 6.4 kHz (zc, phasor), 51.2 kHz (fll, shared multiplier); pre-layout.
+Activity: 50.2 Hz, 1 p.u., 0.1% noise, gate-level simulation; outputs checked vs RTL.
+
+variant       area um2  cells   FFs  leak nW  total nW  seq nW  gl==rtl
+fll_B12         115588  15852  1228    41.32   5001.21 2608.63  yes (16 f, 7 r)
+exit 0

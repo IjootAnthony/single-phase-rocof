@@ -1,0 +1,6 @@
+M B=10 zc     steady 6.84/0.032  harmonic 8.48/0.047  oob 848.76/4.779  mod_amp 18.00/0.146  mod_phase 51.80/11.634  ramp 7.89/0.126  | resp 1258/224 ms  lat 25.0/104.4 ms  | accuracy fail (excl. oob)  timing fail
+M B=10 phasor steady 21.67/0.108  harmonic 2.29/0.017  oob 180.97/0.367  mod_amp 2.29/0.011  mod_phase 49.05/11.508  ramp 19.00/0.107  | resp 74/250 ms  lat 39.4/119.1 ms  | accuracy fail (excl. oob)  timing PASS
+M B=10 fll    steady 2.35/0.018  harmonic 65.89/0.021  oob 807.11/2.662  mod_amp 31.11/0.291  mod_phase 66.70/11.662  ramp 3.13/0.021  | resp 100/260 ms  lat 39.8/119.8 ms  | accuracy fail (excl. oob)  timing PASS
+M B=12 zc     steady 4.58/0.022  harmonic 4.34/0.019  oob 855.79/4.775  mod_amp 14.31/0.122  mod_phase 50.65/11.630  ramp 4.48/0.112  | resp 66/224 ms  lat 24.8/104.4 ms  | accuracy PASS (excl. oob)  timing PASS
+M B=12 phasor steady 21.67/0.111  harmonic 2.29/0.012  oob 180.21/0.368  mod_amp 2.29/0.009  mod_phase 48.28/11.508  ramp 19.92/0.111  | resp 74/250 ms  lat 36.4/118.3 ms  | accuracy fail (excl. oob)  timing PASS
+M B=12 fll    steady 2.63/0.017  harmonic 66.66/0.017  oob 803.80/2.664  mod_amp 32.28/0.295  mod_phase 67.83/11.668  ramp 3.01/0.018  | resp 100/260 ms  lat 59.8/119.8 ms  | accuracy fail (excl. oob)  timing PASS

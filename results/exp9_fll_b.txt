@@ -1,4 +1,4 @@
-gamma=184   avg=1  loop delay   7.4 ms  worst 1.44 (harmonic)  resp 70/100  lat 19.5/22.0  fail
-gamma=184   avg=2  loop delay   7.4 ms  worst 1.23 (harmonic)  resp 78/100  lat 29.5/41.8  fail
-gamma=368   avg=1  loop delay   3.6 ms  worst 2.26 (harmonic)  resp 422/100  lat 15.6/22.0  fail
-gamma=368   avg=2  loop delay   3.6 ms  worst 1.50 (harmonic)  resp 86/120  lat 25.6/41.8  fail
+gamma=184   avg=1  loop delay   7.4 ms  worst 1.21 (harmonic)  resp 70/100  lat 19.5/22.0  fail
+gamma=184   avg=2  loop delay   7.4 ms  worst 1.07 (harmonic)  resp 78/102  lat 29.5/41.8  fail
+gamma=368   avg=1  loop delay   3.6 ms  worst 1.54 (harmonic)  resp 106/120  lat 15.6/22.0  fail
+gamma=368   avg=2  loop delay   3.6 ms  worst 1.13 (harmonic)  resp 94/118  lat 25.6/41.8  fail

@@ -1,4 +1,4 @@
-P B=8  phasor1steady 18.04/1.316  harmonic 0.00/0.000  mod_amp 17.93/1.545  mod_phase 23.61/1.894  ramp 17.49/1.499  | resp 76/86 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy fail (excl. oob)  timing PASS
-P B=10 phasor1steady 6.15/0.401  harmonic 0.00/0.000  mod_amp 5.34/0.458  mod_phase 6.19/0.560  ramp 4.69/0.507  | resp 80/56 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy fail (excl. oob)  timing PASS
-P B=12 phasor1steady 2.33/0.114  harmonic 0.00/0.000  mod_amp 1.53/0.114  mod_phase 2.23/0.368  ramp 2.30/0.163  | resp 58/56 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS
-P B=11 phasor1steady 2.84/0.172  harmonic 0.00/0.000  mod_amp 1.91/0.210  mod_phase 3.07/0.433  ramp 3.37/0.221  | resp 68/56 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS
+P B=8  phasor1steady 21.09/1.888  harmonic 0.00/0.000  mod_amp 17.93/1.545  mod_phase 23.61/1.894  ramp 17.98/1.343  | resp 80/100 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy fail (excl. oob)  timing PASS
+P B=10 phasor1steady 5.51/0.477  harmonic 0.00/0.000  mod_amp 5.34/0.458  mod_phase 6.19/0.560  ramp 4.04/0.450  | resp 70/58 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy fail (excl. oob)  timing PASS
+P B=11 phasor1steady 3.59/0.305  harmonic 0.00/0.000  mod_amp 1.91/0.210  mod_phase 3.07/0.433  ramp 3.15/0.183  | resp 50/58 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS
+P B=12 phasor1steady 2.62/0.191  harmonic 0.00/0.000  mod_amp 1.53/0.114  mod_phase 2.23/0.368  ramp 2.50/0.142  | resp 50/58 ms  lat 22.7/32.7 ms (incl. processing)  | accuracy PASS (excl. oob)  timing PASS

@@ -1,6 +1,6 @@
-box1 Df=0.5cyc Dr=1.0cyc  worst 17.18 (steady)  resp 30/50 ms  lat 17.7/27.5 ms  fail
-box1 Df=0.5cyc Dr=2.0cyc  worst 17.18 (steady)  resp 30/70 ms  lat 17.7/37.5 ms  fail
-box1 Df=1.0cyc Dr=1.0cyc  worst 16.44 (steady)  resp 38/56 ms  lat 22.7/32.5 ms  fail
-box1 Df=1.0cyc Dr=2.0cyc  worst 16.44 (steady)  resp 38/76 ms  lat 22.7/42.5 ms  fail
-box1 Df=2.0cyc Dr=1.0cyc  worst 15.83 (steady)  resp 56/76 ms  lat 32.7/42.5 ms  fail
-box1 Df=2.0cyc Dr=2.0cyc  worst 15.83 (steady)  resp 56/96 ms  lat 32.7/52.5 ms  fail
+box1 Df=0.5cyc Dr=1.0cyc  worst 16.73 (steady)  resp 30/50 ms  lat 17.7/27.5 ms  fail
+box1 Df=0.5cyc Dr=2.0cyc  worst 16.73 (steady)  resp 30/70 ms  lat 17.7/37.5 ms  fail
+box1 Df=1.0cyc Dr=1.0cyc  worst 16.70 (steady)  resp 38/58 ms  lat 22.7/32.5 ms  fail
+box1 Df=1.0cyc Dr=2.0cyc  worst 16.70 (steady)  resp 38/78 ms  lat 22.7/42.5 ms  fail
+box1 Df=2.0cyc Dr=1.0cyc  worst 16.05 (steady)  resp 58/78 ms  lat 32.7/42.5 ms  fail
+box1 Df=2.0cyc Dr=2.0cyc  worst 16.05 (steady)  resp 58/98 ms  lat 32.7/52.5 ms  fail

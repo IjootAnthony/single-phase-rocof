@@ -110,16 +110,19 @@ def design_space():
             if m:
                 rows.append((name, *m.groups()))
     lines = [r"\begin{table}[t]",
-             r"\caption{Phasor design space, floating point, 12 bits, 63\,dB SNR, ROCOF baseline one "
-             r"cycle. Worst: largest $|$FE$|$ or $|$RFE$|$ divided by its limit over all accuracy tests. "
-             r"f/R: frequency/ROCOF. n.s.: never settles inside the limit. Bold: outside a limit.}",
+             r"\caption{Phasor design space: floating-point filters after a 12-bit quantizer, 63\,dB SNR, "
+             r"ROCOF baseline one cycle. Worst: largest $|$FE$|$ or $|$RFE$|$ divided by its limit over all "
+             r"accuracy tests. f/R: frequency/ROCOF. Latency of the floating-point models plus $t_p = 2.7$\,ms; "
+             r"for PH/2 and PH1 it is one sample (0.2\,ms) below the hardware values of "
+             r"Table~\ref{tab:results}. "
+             r"Bold: outside a limit.}",
              r"\label{tab:design}", r"\centering", r"\footnotesize", r"\setlength{\tabcolsep}{2.5pt}",
              r"\begin{tabular}{@{}llrccl@{}}", r"\toprule",
              r"Filter & $D_f$ & Worst & Response & Latency & Fails on \\",
              r" & (cyc.) & & f/R (ms) & f/R (ms) & \\", r"\midrule"]
     last = None
     for name, df, worst, wt, ra, rb, la, lb in rows:
-        df_s = {"0.5": r"$\frac{1}{2}$", "1.0": "1", "2.0": "2"}[df]
+        df_s = {"0.5": "0.5", "1.0": "1", "2.0": "2"}[df]
         w = worst if float(worst) <= 1 else r"\textbf{" + worst + "}"
         lat = lambda v: f"{float(v):.1f}" if float(v) <= 40 else r"\textbf{" + f"{float(v):.1f}" + "}"
         lines.append(("" if name == last else name) + f" & {df_s} & {w} & {_ms(ra, 90)}/{_ms(rb, 120)} & "
@@ -140,7 +143,7 @@ def fll_sweep():
             if m:
                 rows.append(m.groups())
     lines = [r"\begin{table}[t]",
-             r"\caption{FLL loop gain and output averaging (floating point, 12 bits, 63\,dB SNR, "
+             r"\caption{FLL loop gain and output averaging (floating point after a 12-bit quantizer, 63\,dB SNR, "
              r"three-cycle ROCOF fit). Latency includes the 2.1\,ms hardware processing time.}",
              r"\label{tab:fll}", r"\centering", r"\footnotesize", r"\setlength{\tabcolsep}{3pt}",
              r"\begin{tabular}{@{}rcrrccl@{}}", r"\toprule",

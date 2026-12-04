@@ -12,6 +12,7 @@ import os
 import re
 
 import matplotlib
+import matplotlib.ticker
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -104,6 +105,9 @@ def accuracy_fig():
         ax.axhline(1.0, color=INK, lw=0.8)
         ax.set_title(title, fontsize=7.5, color=INK)
         ax.set_yscale("log")
+        ax.set_yticks([0.5, 1, 2, 5])
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FormatStrFormatter("%g"))
+        ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
         ax.set_xticks([8, 10, 11, 12])
         ax.set_xlim(7.5, 12.5)
         ax.set_xlabel("ADC bits")

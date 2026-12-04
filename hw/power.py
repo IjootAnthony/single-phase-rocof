@@ -60,7 +60,7 @@ def make(name, B):
 
 VARIANTS = [("zc", 12), ("phasor", 12), ("phasorh", 12), ("fll", 12),
             ("zc", 10), ("phasor", 10), ("phasorh", 10), ("fll", 8),
-            ("phasor1", 12), ("phasor1", 11), ("phasor1", 10)]
+            ("phasor1", 13), ("phasor1", 12), ("phasor1", 11), ("phasor1", 10)]
 
 
 def run(cmd, timeout=3600):
@@ -205,7 +205,7 @@ def main():
         if only and tag not in only:
             continue
         rng = np.random.default_rng(7)
-        t, x, *_ = S.steady(50.2, SIM_S)
+        t, x, *_ = S.steady(50.2, SIM_S, phase=0.3)   # stimulus of Table VI
         q = S.quantise(x, B, noise_rms=0.001, rng=rng)
         dut = make(name, B)
         area, cells, ffs = synth(tag, dut)

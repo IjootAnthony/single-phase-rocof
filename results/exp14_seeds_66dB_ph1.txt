@@ -1,3 +1,0 @@
-P class, 66 dB SNR, 25 noise seeds; worst accuracy margin (limit 1)
-  B=12 PH1   median 0.70  95th pct 0.85  max 0.85  pass 25/25
-  B=11 PH1   median 0.81  95th pct 0.93  max 0.93  pass 25/25

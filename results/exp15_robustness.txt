@@ -1,0 +1,15 @@
+(a) 1 % harmonics 2..50 on an off-nominal fundamental, 10 seeds: worst |FE| (mHz) / |RFE| (Hz/s) and margin (limits 5 mHz, 0.4 Hz/s)
+  f = 48.0 Hz   PH/2  6.53/0.343 (1.31)   PH1 12.92/0.496 (2.58)
+  f = 49.0 Hz   PH/2  4.03/0.305 (0.81)   PH1  7.80/0.458 (1.56)
+  f = 51.0 Hz   PH/2  3.60/0.305 (0.76)   PH1  6.32/0.381 (1.26)
+  f = 52.0 Hz   PH/2  5.77/0.343 (1.15)   PH1  9.49/0.477 (1.90)
+
+(b) initial phase of the fundamental, seed 0: worst steady-state and harmonic margin
+  phase   0.0 deg   PH/2 0.83   PH1 0.92
+  phase  45.0 deg   PH/2 0.86   PH1 1.00
+  phase  90.0 deg   PH/2 0.86   PH1 0.91
+  phase 135.0 deg   PH/2 0.77   PH1 0.81
+  phase 180.0 deg   PH/2 0.85   PH1 0.92
+  phase 225.0 deg   PH/2 0.85   PH1 1.08
+  phase 270.0 deg   PH/2 0.73   PH1 0.95
+  phase 315.0 deg   PH/2 0.81   PH1 0.88

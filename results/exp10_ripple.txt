@@ -1,5 +1,5 @@
 baseline  df_Hz  measured_mHz  predicted_mHz
-half cycle -2.0  1.662  1.663
+half cycle -2.0  1.664  1.663
 half cycle -1.8  1.208  1.208
 half cycle -1.6  0.846  0.845
 half cycle -1.4  0.564  0.564
@@ -18,8 +18,8 @@ half cycle +1.2  0.337  0.337
 half cycle +1.4  0.534  0.534
 half cycle +1.6  0.793  0.793
 half cycle +1.8  1.124  1.124
-half cycle +2.0  1.534  1.535
-one cycle  -2.0  1.650  1.650
+half cycle +2.0  1.536  1.535
+one cycle  -2.0  1.649  1.650
 one cycle  -1.8  1.200  1.200
 one cycle  -1.6  0.841  0.841
 one cycle  -1.4  0.562  0.562
@@ -38,8 +38,8 @@ one cycle  +1.2  0.336  0.336
 one cycle  +1.4  0.531  0.531
 one cycle  +1.6  0.789  0.789
 one cycle  +1.8  1.117  1.117
-one cycle  +2.0  1.523  1.523
-two cycles -2.0  1.598  1.598
+one cycle  +2.0  1.522  1.523
+two cycles -2.0  1.597  1.598
 two cycles -1.8  1.170  1.170
 two cycles -1.6  0.824  0.824
 two cycles -1.4  0.553  0.553

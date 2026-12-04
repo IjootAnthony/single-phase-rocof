@@ -41,7 +41,7 @@ for D, lab, col, mk, ls in D_SET:
     meas, pred = [], []
     for d in dfs:
         f = F0 + d
-        sig = S.steady(f, 2.0)
+        sig = S.steady(f)
         fe, _ = V.errors(lambda x: E.phasor_ds(x, "tri2", D, N), sig)
         rho = H(f + F0) / H(f - F0)
         meas.append(fe * 1e3)

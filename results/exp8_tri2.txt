@@ -1,6 +1,6 @@
-tri2 Df=0.5cyc Dr=1.0cyc  worst 0.68 (steady)  resp 50/66 ms  lat 27.5/37.5 ms  PASS
-tri2 Df=0.5cyc Dr=2.0cyc  worst 0.68 (steady)  resp 50/86 ms  lat 27.5/47.5 ms  fail
-tri2 Df=1.0cyc Dr=1.0cyc  worst 0.68 (steady)  resp 56/74 ms  lat 32.5/42.5 ms  fail
-tri2 Df=1.0cyc Dr=2.0cyc  worst 0.68 (steady)  resp 56/94 ms  lat 32.5/52.5 ms  fail
-tri2 Df=2.0cyc Dr=1.0cyc  worst 0.50 (steady)  resp 74/94 ms  lat 42.5/52.5 ms  fail
-tri2 Df=2.0cyc Dr=2.0cyc  worst 0.50 (steady)  resp 74/112 ms  lat 42.5/62.5 ms  fail
+tri2 Df=0.5cyc Dr=1.0cyc  worst 0.73 (steady)  resp 50/66 ms  lat 27.5/37.5 ms  PASS
+tri2 Df=0.5cyc Dr=2.0cyc  worst 0.73 (steady)  resp 50/86 ms  lat 27.5/47.5 ms  fail
+tri2 Df=1.0cyc Dr=1.0cyc  worst 0.58 (steady)  resp 54/74 ms  lat 32.5/42.5 ms  fail
+tri2 Df=1.0cyc Dr=2.0cyc  worst 0.58 (steady)  resp 54/94 ms  lat 32.5/52.5 ms  fail
+tri2 Df=2.0cyc Dr=1.0cyc  worst 0.46 (steady)  resp 74/94 ms  lat 42.5/52.5 ms  fail
+tri2 Df=2.0cyc Dr=2.0cyc  worst 0.46 (steady)  resp 74/112 ms  lat 42.5/62.5 ms  fail

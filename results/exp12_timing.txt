@@ -1,19 +1,17 @@
 (a) sample-clock frequency error: worst steady-state FE (mHz), limit 5 mHz
-     0 ppm   PH  2.72   PH/2  3.48   PH1  4.62
-    20 ppm   PH  4.15   PH/2  4.24   PH1  4.62
-    50 ppm   PH  5.77   PH/2  5.77   PH1  5.78
-   100 ppm   PH  7.97   PH/2  8.82   PH1  8.73
+     0 ppm   PH  3.53   PH/2  4.86   PH1  4.62
+    20 ppm   PH  4.24   PH/2  5.00   PH1  5.39
+    50 ppm   PH  5.68   PH/2  7.29   PH1  6.55
+   100 ppm   PH  8.11   PH/2  9.49   PH1  9.26
 
 (b) sampling jitter: worst steady-state FE/limit, RFE/limit
-   0.0 us   PH 0.54/0.24   PH/2 0.70/0.57   PH1 0.92/0.72
-   0.1 us   PH 0.54/0.24   PH/2 0.70/0.76   PH1 0.92/0.72
-   1.0 us   PH 0.68/0.24   PH/2 0.83/0.67   PH1 1.15/0.76
-   3.0 us   PH 0.68/0.29   PH/2 1.17/0.86   PH1 1.44/0.91
+   0.0 us   PH 0.71/0.29   PH/2 0.97/0.76   PH1 0.92/0.81
+   0.1 us   PH 0.71/0.33   PH/2 0.97/0.76   PH1 0.85/0.81
+   1.0 us   PH 0.70/0.33   PH/2 0.86/0.76   PH1 0.92/0.86
+   3.0 us   PH 0.70/0.33   PH/2 1.38/1.05   PH1 1.30/1.14
 
 (c) counter misalignment with the reporting grid: latency f/ROCOF (ms), limit 40
     0 samples (0.00 ms)   PH 42.3/62.3   PH/2 27.7/37.7   PH1 22.7/32.7
     1 samples (0.16 ms)   PH 62.2/62.2   PH/2 37.5/37.5   PH1 32.5/32.5
     8 samples (1.25 ms)   PH 61.1/61.1   PH/2 36.4/36.4   PH1 31.4/31.4
    32 samples (5.00 ms)   PH 57.3/57.3   PH/2 32.7/32.7   PH1 27.7/27.7
-PH/2 counter +8 samples: worst 0.91 (steady), steady 4.53/0.229, harmonic 2.77/0.267, mod_amp 2.77/0.267, mod_phase 3.21/0.254, ramp 2.83/0.237, resp 56/68 ms
-PH1 counter +8 samples: worst 0.75 (steady), steady 3.77/0.267, harmonic 2.86/0.286, mod_amp 2.91/0.286, mod_phase 3.64/0.281, ramp 2.94/0.240, resp 66/56 ms

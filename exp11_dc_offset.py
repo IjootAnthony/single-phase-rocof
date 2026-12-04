@@ -25,6 +25,7 @@ raw = {"zc": lambda x: I.run_zc(x, I.ZCParams(G=2, F=8)),
        "phasor": lambda x: I.run_phasor(x, I.PhasorParams(L=10, T=16, ITER=14)),
        "phasorh": lambda x: I.run_phasor_half(x, I.PhasorHalfParams()),
        "phasor1": lambda x: I.run_phasor1(x, I.Phasor1Params()),
+       "phasor1_nodcb": lambda x: I.run_phasor1(x, I.Phasor1Params(DCB=0)),
        "phasor1_dcb8": lambda x: I.run_phasor1(x, I.Phasor1Params(DCB=8)),
        "phasor1_dcb10": lambda x: I.run_phasor1(x, I.Phasor1Params(DCB=10)),
        "fll": lambda x: I.run_fll(x, FLL_A - B + 1, I.FLLParams(A=FLL_A, C=24, R=16))}

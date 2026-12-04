@@ -31,7 +31,7 @@ DESIGNS = {
     "PH1": (lambda x, k0=None: I.run_phasor1(x, I.Phasor1Params(**({} if k0 is None else {"K0": k0}))),
             I.N - 1, 17 / FS),
 }
-FREQS = np.linspace(F0 - 2, F0 + 2, 9)
+FREQS = np.linspace(F0 - 2, F0 + 2, 41)
 
 
 def q(x):
@@ -53,7 +53,7 @@ for ppm in (0, 20, 50, 100):
     row = []
     for name, (run, _, _) in DESIGNS.items():
         def sig(f, eps=eps):
-            t, x, fr, rr, v = S.steady(f / (1 + eps), 2.0)
+            t, x, fr, rr, v = S.steady(f / (1 + eps))
             return t, x, np.full_like(t, f), rr, v
         fe, _ = steady_worst(run, sig)
         row.append(f"{name} {fe * 1e3:5.2f}")
@@ -64,9 +64,9 @@ for sj in (0.0, 0.1e-6, 1e-6, 3e-6):
     row = []
     for name, (run, _, _) in DESIGNS.items():
         def sig(f, sj=sj):
-            t = np.arange(int(2.0 * FS)) / FS
+            t = np.arange(int(S.SS_DURATION * FS)) / FS
             j = np.random.default_rng(99).standard_normal(len(t)) * sj
-            x = np.cos(2 * np.pi * f * (t + j) + 0.3)
+            x = np.cos(2 * np.pi * f * (t + j) + S.PHASE)
             return t, x, np.full_like(t, f), np.zeros_like(t), np.ones_like(t, bool)
         fe, re = steady_worst(run, sig)
         row.append(f"{name} {fe / 0.005:4.2f}/{re / 0.4:4.2f}")

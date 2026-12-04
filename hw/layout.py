@@ -112,7 +112,7 @@ def main():
         shutil.copy(os.path.join(HERE, f"build/layout/{tag}_post.v"),
                     os.path.join(HERE, f"build/{tag}_post_gl.v"))
         rng = np.random.default_rng(7)
-        _, x, *_ = S.steady(50.2, power.SIM_S)
+        _, x, *_ = S.steady(50.2, power.SIM_S, phase=0.3)
         q = S.quantise(x, B, noise_rms=0.001, rng=rng)
         ratio = getattr(dut, "ratio", 1)
         gl = power.gate_sim(f"{tag}_post", B, q, ratio)

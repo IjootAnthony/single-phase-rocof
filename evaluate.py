@@ -54,7 +54,9 @@ def suite(cls):
     """Test signals for one class: dict name -> list of signals."""
     c = S.TESTS[cls]
     out = {}
-    out["steady"] = [S.steady(F0 + d) for d in np.linspace(-c["f_range"], c["f_range"], 9)]
+    # 0.1 Hz steps over the class range (41 points for P)
+    nf = int(round(2 * c["f_range"] / 0.1)) + 1
+    out["steady"] = [S.steady(F0 + d) for d in np.linspace(-c["f_range"], c["f_range"], nf)]
     out["harmonic"] = [S.harmonic(h, c["harm_level"]) for h in range(2, 51)]
     if cls == "M":
         # interharmonics just outside the passband (f0 +- FR/2) and further out

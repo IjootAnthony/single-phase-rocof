@@ -21,6 +21,10 @@ import numpy as np
 F0 = 50.0          # nominal frequency (Hz)
 FS = 6400.0        # sampling rate (Hz): 128 samples per nominal cycle
 FR = 50.0          # reporting rate (frames/s)
+PHASE = 0.0        # initial phase of the fundamental (rad); 0 as in the
+                   # standard's reference signals (Clause 6, Annex C)
+SS_DURATION = 5.6  # steady-state and harmonic tests: 0.6 s settling + 5 s
+                   # measured (Clause 6.3: at least 5 s per condition)
 
 # Test conditions (P and M class). Values follow the test types of
 # IEC/IEEE 60255-118-1:2018; see LIMITS in evaluate.py for the error limits.
@@ -41,13 +45,19 @@ def _time(duration):
     return np.arange(int(round(duration * FS))) / FS
 
 
-def steady(f, duration=2.0, phase=0.3):
+def steady(f, duration=None, phase=None):
+    duration = SS_DURATION if duration is None else duration
+    phase = PHASE if phase is None else phase
     t = _time(duration)
     x = np.cos(2 * np.pi * f * t + phase)
     return t, x, np.full_like(t, f), np.zeros_like(t), np.ones_like(t, bool)
 
 
-def harmonic(h, level, duration=2.0, f=F0, phase=0.3, hphase=0.0):
+def harmonic(h, level, duration=None, f=F0, phase=None, hphase=0.0):
+    """Fundamental plus harmonic h; with phase = hphase = 0 this is the
+    standard's phase-A signal Xm cos(w0 t) + Xm kx cos(h w0 t)."""
+    duration = SS_DURATION if duration is None else duration
+    phase = PHASE if phase is None else phase
     t = _time(duration)
     x = np.cos(2 * np.pi * f * t + phase) + level * np.cos(2 * np.pi * h * f * t + hphase)
     return t, x, np.full_like(t, f), np.zeros_like(t), np.ones_like(t, bool)
@@ -94,7 +104,7 @@ def ramp(rate, f_start, f_end, pre=1.0, post=1.0, exclude=0.0):
     f_ref = f_start + rate * tr
     # phase: exact integral of f_ref (piecewise quadratic, trapezoid is exact)
     psi = 2 * np.pi * np.concatenate([[0], np.cumsum((f_ref[1:] + f_ref[:-1]) / 2) / FS])
-    x = np.cos(psi + 0.3)
+    x = np.cos(psi + PHASE)
     in_ramp = (t >= pre) & (t <= pre + t_ramp)
     rocof_ref = np.where(in_ramp, rate, 0.0)
     valid = in_ramp & (t >= pre + exclude) & (t <= pre + t_ramp - exclude)
@@ -109,7 +119,7 @@ def step(kind, size, duration=2.0, t_step=1.0, f=F0):
     after = t >= t_step
     amp = np.where(after & (kind == "amp"), 1 + size, 1.0)
     ph = np.where(after & (kind == "phase"), size, 0.0)
-    x = amp * np.cos(2 * np.pi * f * t + 0.3 + ph)
+    x = amp * np.cos(2 * np.pi * f * t + PHASE + ph)
     return t, x, np.full_like(t, f), np.zeros_like(t), np.ones_like(t, bool)
 
 

@@ -1,5 +1,13 @@
-P class, 63 dB SNR, 25 noise seeds; worst accuracy margin (limit 1)
-  B=12 PH/2  median 0.70  95th pct 0.85  max 0.85  pass 25/25
-  B=12 PH1   median 0.77  95th pct 0.99  max 1.00  pass 23/25
-  B=11 PH/2  median 0.76  95th pct 0.91  max 1.00  pass 24/25
-  B=11 PH1   median 0.91  95th pct 1.08  max 1.10  pass 14/25
+Worst P-class accuracy margin over noise seeds (limit 1); p95: one-sided 95 % upper bound on the failure probability
+P class, 63 dB SNR, DC 0.0 %, clock +0 ppm | B=12 PH1   n=500 pass 449/500  median 0.89  p99 1.09  max 1.23  fail-prob <= 12.70 %  top-decile tests {'steady': 51}
+P class, 63 dB SNR, DC 0.0 %, clock +0 ppm | B=12 PH/2  n=500 pass 477/500  median 0.86  p99 1.02  max 1.18  fail-prob <= 6.45 %  top-decile tests {'steady': 50}
+P class, 66 dB SNR, DC 0.0 %, clock +0 ppm | B=12 PH1   n=200 pass 200/200  median 0.77  p99 0.92  max 0.92  fail-prob <= 1.49 %  top-decile tests {'steady': 33}
+P class, 66 dB SNR, DC 0.0 %, clock +0 ppm | B=12 PH/2  n=200 pass 200/200  median 0.82  p99 0.87  max 0.87  fail-prob <= 1.49 %  top-decile tests {'steady': 20}
+P class, 63 dB SNR, DC 0.0 %, clock +0 ppm | B=13 PH1   n=200 pass 191/200  median 0.83  p99 1.08  max 1.14  fail-prob <= 7.72 %  top-decile tests {'steady': 21, 'ramp': 1}
+P class, 63 dB SNR, DC 0.0 %, clock +0 ppm | B=13 PH/2  n=200 pass 197/200  median 0.86  p99 1.02  max 1.02  fail-prob <= 3.83 %  top-decile tests {'steady': 20}
+P class, 66 dB SNR, DC 1.0 %, clock +20 ppm | B=12 PH1   n=100 pass 84/100  median 0.92  p99 1.08  max 1.08  fail-prob <= 23.28 %  top-decile tests {'steady': 16}
+P class, 66 dB SNR, DC 1.0 %, clock +20 ppm | B=12 PH/2  n=100 pass 75/100  median 0.97  p99 1.08  max 1.08  fail-prob <= 33.13 %  top-decile tests {'steady': 12}
+P class, 66 dB SNR, DC 1.0 %, clock +10 ppm | B=12 PH1   n=100 pass 99/100  median 0.82  p99 0.96  max 1.00  fail-prob <= 4.66 %  top-decile tests {'steady': 10}
+P class, 66 dB SNR, DC 1.0 %, clock +10 ppm | B=12 PH/2  n=100 pass 99/100  median 0.85  p99 0.98  max 1.00  fail-prob <= 4.66 %  top-decile tests {'steady': 14}
+P class, 63 dB SNR, DC 1.0 %, clock +20 ppm | B=12 PH1   n=100 pass 20/100  median 1.04  p99 1.23  max 1.31  fail-prob <= 86.33 %  top-decile tests {'steady': 10}
+P class, 63 dB SNR, DC 1.0 %, clock +20 ppm | B=12 PH/2  n=100 pass 29/100  median 1.00  p99 1.18  max 1.19  fail-prob <= 78.41 %  top-decile tests {'steady': 10}

@@ -1,0 +1,12 @@
+PH1 at 13 bits (R3 review): synthesis as in hw_power_phasor1.txt (Yosys 0.38, Sky130 HD tt, 6.4 kHz,
+same 0.3 s gate-level stimulus, gl==rtl checked). The OpenSTA build available for this run has no
+read_vcd, so activities were annotated per net from the VCD with hw/vcd_activity.py. That flow gives
+401.1 nW for phasor1_B12_W3 against 348.9 nW with read_vcd, so only ratios between its rows are used.
+Area and flip-flops are exact.
+
+variant          area um2  cells   FFs  leak nW  total nW (vcd_activity flow)
+phasor1_B13_W3      61939   8206   463    23.16    417.42
+phasor1_B12_W3      60796   8079   454    22.40    401.10
+phasor1_B11_W3      58963   8044   445    21.80    381.61
+
+13 vs 12 bits: area +1.9 %, power +4.1 % (same flow). 11 vs 12: -4.9 % here, -4.8 % with read_vcd.
